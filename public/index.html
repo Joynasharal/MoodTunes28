@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>MoodTunes</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>🎶 MoodTunes</h1>
+    <p>Select your mood and get AI song recommendations</p>
+
+    <div class="buttons">
+      <button data-mood="Happy">😊 Happy</button>
+      <button data-mood="Sad">😢 Sad</button>
+      <button data-mood="Angry">😡 Angry</button>
+      <button data-mood="Relaxed">😌 Relaxed</button>
+      <button data-mood="Surprise Me">🎲 Surprise Me</button>
+    </div>
+
+    <div id="songsList" class="songs"></div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
